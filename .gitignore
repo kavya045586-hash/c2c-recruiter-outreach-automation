@@ -1,0 +1,29 @@
+# Secrets and sessions: NEVER commit
+.env
+session.json
+
+# Scraped personal data and logs
+recruiters.csv
+email_sent_history.csv
+debug_page.html
+debug_search.png
+
+# Resumes
+resume/*
+!resume/.gitkeep
+
+# Test scripts
+test_smtp.py
+est_smtp.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
