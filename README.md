@@ -1,4 +1,4 @@
-# C2C Recruiter Outreach Automation
+# CTC Recruiter Outreach Automation
 
 A command-line Python pipeline that finds recent US Corp-to-Corp (C2C) hiring posts on LinkedIn, extracts recruiter contact details and required skills, and sends personalised outreach emails through Gmail.
 
