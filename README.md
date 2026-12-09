@@ -48,7 +48,7 @@ Login (session.json) -> LinkedIn search + scroll -> Extract + filter -> recruite
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/c2c-recruiter-outreach-automation.git
+git clone https://github.com/kavya045586-hash/c2c-recruiter-outreach-automation.git
 cd c2c-recruiter-outreach-automation
 
 pip install -r requirements.txt
