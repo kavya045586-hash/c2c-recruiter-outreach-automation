@@ -2,11 +2,11 @@
 
 A command-line Python pipeline that finds recent US Corp-to-Corp (C2C) hiring posts on LinkedIn, extracts recruiter contact details and required skills, and sends personalised outreach emails through Gmail.
 
-Built for the API C2C internship assessment.
+Built for the API CTC internship assessment.
 
 ## Features
 
-- **LinkedIn search** using role keywords (for example `Java Developer C2C`), restricted to posts from the **last 24 hours** and the **United States**
+- **LinkedIn search** using role keywords (for example `Java Developer CTC`), restricted to posts from the **last 24 hours** and the **United States**
 - **Exclusion terms** (Bench, Sales, W2, Full-Time, Hotlist) so results are real hiring posts
 - **Recruiter extraction**: name, email, job title, skills and post URL
 - **Strict filters**: skips non-US posts, bench-marketing posts, posts with no email, and duplicates
